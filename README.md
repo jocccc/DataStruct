@@ -1,2 +1,2 @@
 # LeetCode
-code.
+code by C.
